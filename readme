@@ -1,0 +1,39 @@
+# 📩 SMS Spam Classification (Machine Learning Project)
+
+This project is an end-to-end **SMS Spam Classifier** built as a learning project to understand the complete Machine Learning workflow.
+
+## 🚀 Features
+- Text preprocessing using NLTK
+- Feature extraction with TF-IDF
+- Logistic Regression classifier
+- Evaluation using Precision, Recall, F1-score
+- Model persistence using Joblib
+- Interactive UI built with Streamlit
+
+## 🧠 ML Pipeline
+1. Raw SMS text
+2. Text preprocessing (lowercasing, stopwords removal, lemmatization)
+3. TF-IDF vectorization
+4. Logistic Regression training
+5. Model evaluation
+6. Inference using Streamlit UI
+
+## 🛠️ Tech Stack
+- Python
+- Scikit-learn
+- NLTK
+- Streamlit
+- Joblib
+
+## ▶️ How to Run Locally
+
+```bash
+# create virtual environment
+python -m venv venv
+venv\Scripts\activate
+
+# install dependencies
+pip install -r requirements.txt
+
+# run the app
+streamlit run app.py
